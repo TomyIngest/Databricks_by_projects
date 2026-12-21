@@ -1,0 +1,2 @@
+# Lakeflow pipeline settings files cannot be committed to Git folders
+*.dbpipeline.json
